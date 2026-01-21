@@ -42,10 +42,8 @@ Here are some key projects that highlight my AI engineering work:
 |---------|------|------|
 | **Diabetics Prediction (Notebook)** | Python, ML | Classic ML modeling |
 | **Heart Disease API** | FastAPI, ML | AI API service |
-| **Diabetis Prediction API** | FastAPI | REST AI API |
 | **Computer Vision** | CV, PyTorch | Vision/ML tools |
 
-*(Pin these repos on your GitHub so they show up on your profile prominently)*
 
 ---
 
